@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://salpiform-emmy-peakless.ngrok-free.dev",
+  baseURL: import.meta.env.VITE_API_URL,
   headers: {
     "ngrok-skip-browser-warning": "true"
   }
