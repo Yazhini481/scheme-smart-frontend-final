@@ -1,0 +1,9 @@
+{
+  "appId": "com.schemesmart.app",
+  "appName": "SchemeSmart",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server":{
+    "cleartext": true
+  }
+}
